@@ -16,7 +16,6 @@ int main() {
     int i = 1;
     double Percent = interestRate / 100.0;
 
-    // พิมพ์หัวตารางก่อนเข้าลูป
     cout << setw(13) << left << "EndOfYear#";
     cout << setw(13) << left << "PrevBalance";
     cout << setw(13) << left << "Interest";
